@@ -2,3 +2,8 @@ node_modules
 dist
 .env
 .env.local
+
+.vercel
+
+gh-auth.log
+gh-auth.err
